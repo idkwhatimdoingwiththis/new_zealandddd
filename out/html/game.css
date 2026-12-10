@@ -696,7 +696,7 @@ th {
 
 /* Styles for parties */
 .seat.kpd {
-  fill: #00B235;
+  fill: #098137;
 }
 
 .seat.kpo {
@@ -704,13 +704,13 @@ th {
 }
 
 .seat.spd {
-  fill: #E3000F;
+  fill: #D82A20;
   stroke: var(--border-color);
   stroke-width: 1.5px;
 }
 
 .seat.ddp {
-  fill: #D3C24D;
+  fill: #00B9BC;
 }
 
 .seat.z {
@@ -722,7 +722,7 @@ th {
 }
 
 .seat.dvp {
-  fill: #D5AC27;
+  fill: #00529F;
 }
 
 .seat.other {
@@ -730,7 +730,7 @@ th {
 }
 
 .seat.dnvp {
-  fill: #3E88B3;
+  fill: #FDE401;
 }
 
 .seat.nsdap {
