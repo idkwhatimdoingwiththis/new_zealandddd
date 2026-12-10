@@ -222,14 +222,14 @@ Q.budget = 4;
 
 // Proportion of different social groups
 // source: https://surface.syr.edu/cgi/viewcontent.cgi?filename=3&article=1016&context=books&type=additional page 45, table 3.4 - using 1925 figures
-Q.workers = 48; // industry and trade
-Q.old_middle = 13; // "old mittelstand"
+Q.workers = 100; // industry and trade
+Q.old_middle = 0; // "old mittelstand"
 // 16.4 trade & commerce, 6.6 public and private services, 4.4 domestic help
-Q.new_middle = 14; // "new mittelstand"
-Q.rural = 25; // agriculture and forestry employment... but many of those are proletarians so...
+Q.new_middle = 0; // "new mittelstand"
+Q.rural = 0; // agriculture and forestry employment... but many of those are proletarians so...
 // source: https://surface.syr.edu/cgi/viewcontent.cgi?filename=3&article=1016&context=books&type=additional page 43, table 3.3
-Q.unemployed = 8.6;
-Q.catholics = 30;
+Q.unemployed = 0;
+Q.catholics = 0;
 // the amount of unemployment each point of workers_aid can absorb
 Q.workers_aid_support = 1;
 Q.workers_aid = 1;
@@ -281,14 +281,14 @@ Q.unemployed_srpd_pre = 0;
 
 // Support for party by social group
 // they don't have to sum to 100 since the electoral calculations will be normalized.
-Q.workers_spd = 55;
-Q.workers_kpd = 22;
-Q.workers_z = 5;
-Q.workers_ddp = 2;
-Q.workers_dvp = 0;
-Q.workers_dnvp = 6;
+Q.workers_spd = 29.88;
+Q.workers_kpd = 14.06;
+Q.workers_z = 9.60;
+Q.workers_ddp = 6.06;
+Q.workers_dvp = 28.35;
+Q.workers_dnvp = 10.54;
 Q.workers_nsdap = 0;
-Q.workers_other = 10;
+Q.workers_other = 0;
 
 Q.new_middle_spd = 8;
 Q.new_middle_kpd = 1;
