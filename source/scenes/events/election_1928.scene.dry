@@ -1392,29 +1392,29 @@ Q.old_kvp_lippe_elections_vote = Q.kvp_votes * lippe_adjustment_factors.kvp;
 Q.old_dnf_lippe_elections_vote = Q.dnf_votes * lippe_adjustment_factors.dnf;
 
 if (Q.year < 1929) {
-    Q.reichstag_size = 4.91;
+    Q.reichstag_size = 1.2;
 } else if (Q.year < 1930) {
-    Q.reichstag_size = 5.2;
+    Q.reichstag_size = 1.2;
 } else if (Q.year < 1931) {
-    Q.reichstag_size = 5.77;
+    Q.reichstag_size = 1.2;
     if (Q.unemployed < 8) Q.reichstag_size -= 0.1;
 } else if (Q.year < 1932) {
-    Q.reichstag_size = 5.95;
+    Q.reichstag_size = 1.2;
     if (Q.unemployed < 20) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 25) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 30) Q.reichstag_size -= 0.1;
 } else if (Q.year < 1933) {
-    Q.reichstag_size = 6.08;
+    Q.reichstag_size = 1.2;
     if (Q.unemployed < 20) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 25) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 30) Q.reichstag_size -= 0.1;
 } else if (Q.year < 1934) {
-    Q.reichstag_size = 5.95;
+    Q.reichstag_size = 1.2;
     if (Q.unemployed < 20) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 25) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 30) Q.reichstag_size -= 0.1;
 } else {
-    Q.reichstag_size = 5.5;
+    Q.reichstag_size = 1.2;
     if (Q.unemployed < 20) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 25) Q.reichstag_size -= 0.1;
     if (Q.unemployed < 30) Q.reichstag_size -= 0.1;
